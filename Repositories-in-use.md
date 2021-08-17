@@ -4,8 +4,10 @@
   State of California Design System
 
 ### pagefeedback
+  Service supporting per page feedback design system component
 
 ### ca-design-system-gutenberg-blocks
+  WordPress custom Gutenberg blocks that provide a forms based UI that outputs the design system component markup
 
 ## drought.ca.gov
   California state site for drought related information
