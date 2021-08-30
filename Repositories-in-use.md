@@ -1,7 +1,9 @@
 # Current Projects
 
-## design-system
-  State of California Design System
+## In progress: State of California Design System
+
+<a href="https://github.com/cagov/design-system">https://github.com/cagov/design-system</a>
+  
 
 ### pagefeedback
   Service supporting per page feedback design system component
