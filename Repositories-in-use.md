@@ -6,7 +6,6 @@ Currently in early state, used on <a href="https://cannabis.ca.gov">cannabis.ca.
 
 Repository: <a href="https://github.com/cagov/design-system">github.com/cagov/design-system</a>
   
-
 ### Per page feedback backend
 
   Service supporting per page feedback design system component
@@ -36,7 +35,7 @@ Repository: <a href="https://github.com/cagov/cannabis.ca.gov">github.com/cagov/
 Repository: <a href="https://github.com/cagov/digital.ca.gov">github.com/cagov/digital.ca.gov</a>
 
 
-## covid19
+## covid19.ca.gov
   This is the official COVID19 response website for the state of California.
 
 Repository: <a href="https://github.com/cagov/covid19">github.com/cagov/covid19</a>
