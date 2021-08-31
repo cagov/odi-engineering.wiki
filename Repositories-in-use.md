@@ -46,33 +46,33 @@ Repository: <a href="https://github.com/cagov/covid19">github.com/cagov/covid19<
 
 Repository: <a href="https://github.com/cagov/covid-static-data">github.com/cagov/covid-static-data</a>
 
-## covid-static
+### covid-static
   Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
 
 Repository: <a href="https://github.com/cagov/covid-static">github.com/cagov/covid-static</a>
 
-## qna-crawler
+### qna-crawler
   Site crawler for questions and answers prepared for the Microsoft QnA Maker service.
 
 Repository: <a href="https://github.com/cagov/qna-crawler">github.com/cagov/qna-crawler</a>
 
-## covid19-alerts
+### covid19-alerts
 
   Daemons for monitoring the COVID-19 website and report to #covid19-alert channel on slack.
 
 Repository: <a href="https://github.com/cagov/covid19-alerts">github.com/cagov/covid19-alerts</a>
 
-## Cron
+### Cron
   Recurring operations running on FAAS
 
 Repository: <a href="https://github.com/cagov/Cron">github.com/cagov/Cron</a>
 
-## wordpress-integration-api
+### wordpress-integration-api
   currently in use for covid
 
 Repository: <a href="https://github.com/cagov/wordpress-integration-api">github.com/cagov/wordpress-integration-api</a>
 
-## covid-answer-proxy
+### covid-answer-proxy
   proxy service so covid19.ca.gov can call Azure quick answers service
 
 Repository: <a href="https://github.com/cagov/covid-answer-proxy">github.com/cagov/covid-answer-proxy</a>
