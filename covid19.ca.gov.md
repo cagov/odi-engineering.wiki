@@ -14,28 +14,34 @@ Github repos
 : 
 <!-- :List of relevant github repos for this project -->
 
-Lead engineer
-: 
+Technical lead engineer | maintainer
+: Jim (@jbum) 
 <!-- :Name of technical lead of the project -->
 
+
 Back-up engineers
-: 
+: Carter (pipelines), Aaron (support), Chach (occasional support)
 <!-- :Name of backup lead engineer -->
 
+
 Cross-training engineers
-: 
+: Zakiya
 <!-- :Engineers that are cross-trained or onboarding to the project -->
 
 Team contacts
-: 
+: Angie
+: Christian (@xian | @mediajunkie)
 <!-- :Names of who to check with on a project -->
 
+
 Slack channels
-: 
+: #covid19-main
 <!-- :Relevant Slack channels -->
 
 Servers
-: 
+| https://covid19.ca.gov | production |
+| https://preproduction.covid19.ca.gov | pre-production |
+| https://staging.covid19.ca.gov | staging |
 <!-- :Domains and Server assets used for this project -->
 
 Data sources
