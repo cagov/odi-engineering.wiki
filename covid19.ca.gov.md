@@ -1,4 +1,4 @@
-# covid19.ca.gov resources
+# covid19.ca.gov
 
 Project name
 : 
