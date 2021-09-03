@@ -52,9 +52,10 @@ Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
 * Jon
 
 ## Team contacts
-<!-- :Names of who to check with on a project -->
+<!-- :Names of who to check in with on a project -->
 * Angie
 * Christian (@xian | @mediajunkie)
+* Jared
 
 ## Slack channels
 <!-- :Relevant Slack channels -->
