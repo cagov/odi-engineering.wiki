@@ -35,7 +35,7 @@ Team contacts
 
 
 Slack channels
-: #covid19-main
+* #covid19-main
 <!-- :Relevant Slack channels -->
 
 Servers
