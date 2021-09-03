@@ -37,25 +37,29 @@ Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
 
 ## Engineers
 ### Technical lead engineer | maintainer
-: Jim (@jbum) 
+* Jim (@jbum) 
 <!-- :Name of technical lead of the project -->
 
 ### Back-up engineers
-: Carter (pipelines), Aaron (support), Chach (occasional support)
 <!-- :Name of backup lead engineer -->
+* Carter (pipelines)
+* Aaron (support)
+* Chach (occasional support)
 
 ### Cross-training engineers
 <!-- :Engineers that are cross-trained or onboarding to the project -->
-Zakiya, Jon
+* Zakiya
+* Jon
 
 ## Team contacts
-: Angie
-: Christian (@xian | @mediajunkie)
+* Angie
+* Christian (@xian | @mediajunkie)
 <!-- :Names of who to check with on a project -->
 
 ## Slack channels
-* #covid19-main
 <!-- :Relevant Slack channels -->
+| channel | purpose |
+| #covid19-main |  |
 
 ## Servers
 <!-- :Domains and Server assets used for this project -->
@@ -65,9 +69,9 @@ Zakiya, Jon
 | https://preproduction.covid19.ca.gov | pre-production |
 | https://staging.covid19.ca.gov | staging |
 
-
 ## Data sources
 <!-- :What data sources are required. If needed you can create a data-package.json for the repo -->
+* Snowflake
 
 ## Issue boards
 <!-- :What project issue boards or project management tools are used for this project? -->
@@ -85,3 +89,6 @@ Not yet
 ## Other resources
 <!-- :Anything else? -->
 * [Wordpress Editor](https://as-go-covid19-d-001.azurewebsites.net/wp-login.php)
+* Avantpage translation pipeline
+* Page feedback
+
