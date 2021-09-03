@@ -36,7 +36,7 @@ Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
 
 
 ## Engineers
-### Technical lead engineer | maintainer
+### Technical lead engineer
 * Jim (@jbum) 
 <!-- :Name of technical lead of the project -->
 
@@ -52,13 +52,15 @@ Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
 * Jon
 
 ## Team contacts
+<!-- :Names of who to check with on a project -->
 * Angie
 * Christian (@xian | @mediajunkie)
-<!-- :Names of who to check with on a project -->
 
 ## Slack channels
 <!-- :Relevant Slack channels -->
+
 | channel | purpose |
+| --- | --- |
 | #covid19-main |  |
 
 ## Servers
