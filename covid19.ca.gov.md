@@ -39,6 +39,8 @@ Slack channels
 <!-- :Relevant Slack channels -->
 
 Servers
+| domain | type |
+| --- | --- |
 | https://covid19.ca.gov | production |
 | https://preproduction.covid19.ca.gov | pre-production |
 | https://staging.covid19.ca.gov | staging |
