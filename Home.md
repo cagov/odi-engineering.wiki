@@ -5,8 +5,8 @@ Welcome to the odi-engineering wiki!
 
 * Project assets
 
-Organized by public project
-We will merge this with github repos in use once the templates are filled out.
+1. Organized by public project.
+2. We can merge this with github repos in use once the templates are filled out.
 
   * [covid19.ca.gov](covid19.ca.gov)
   * [cannabis.ca.gov](cannabis.ca.gov)
