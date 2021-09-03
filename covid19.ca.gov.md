@@ -57,3 +57,4 @@ README checklist
 Other resources
 : 
 <!-- :Anything else? -->
+* [Wordpress Editor](https://as-go-covid19-d-001.azurewebsites.net/wp-login.php)
