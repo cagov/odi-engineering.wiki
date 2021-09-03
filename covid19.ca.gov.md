@@ -11,8 +11,32 @@ Alternative project names
 connect the dots, please include alternative names. -->
 
 Github repos
-: 
 <!-- :List of relevant github repos for this project -->
+[covid19.ca.gov](https://github.com/cagov/covid19)
+:This is the official COVID19 response website for the state of California.
+
+[covid-static-data](https://github.com/cagov/covid-static-data)
+: static data exports used on covid19.ca.gov, pushes to files.covid19.ca.gov
+
+[covid-static](https://github.com/cagov/covid-static)
+Pdf files, other static docs used on covid19, pushes to files.covid19.ca.gov
+
+[qna-crawler](https://github.com/cagov/qna-crawler)
+: Site crawler for questions and answers prepared for the Microsoft QnA Maker service.
+
+[covid19-alerts](https://github.com/cagov/covid19-alerts)
+:Daemons for monitoring the COVID-19 website and report to #covid19-alert channel on slack.
+
+[Cron](https://github.com/cagov/Cron)
+: Recurring operations running on FAAS
+
+[wordpress-integration-api](https://github.com/cagov/wordpress-integration-api)
+: currently in use for covid
+
+[covid-answer-proxy](https://github.com/cagov/covid-answer-proxy)
+: proxy service so covid19.ca.gov can call Azure quick answers service
+
+
 
 Technical lead engineer | maintainer
 : Jim (@jbum) 
