@@ -51,17 +51,17 @@ Data sources
 <!-- :What data sources are required. If needed you can create a data-package.json for the repo -->
 
 Issue boards
-: 
-<!-- :What project issue boards or project management tools are used for this project? -->
 * [Epics](https://github.com/orgs/cagov/projects/4)
 * [Project board](https://github.com/cagov/covid19/projects/1)
+<!-- :What project issue boards or project management tools are used for this project? -->
+
 
 Documents
-: 
+: Google Drive & Misc
 <!-- :Which documents folder (or Google Drive) is the appropriate one for this project? -->
 
 README checklist
-: 
+: Not yet
 <!-- :We are making a README template for better documenting our code. Is it filled out? -->
 
 Other resources
