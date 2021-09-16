@@ -65,7 +65,7 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Clone `@cagov/wordpress-to-github` repo
 * Edit `WordPressSync/endpoints.json` and add references to the github repos (main, staging and development)
 * Submit PR
-* Copy `wordpress-to-github/schemas/wordpress-to-github-sample.config.json` into your project git repo in folder `wordpress` as `wordpress-to-github.config.json`
+* Copy `wordpress-to-github/schemas/wordpress-to-github-sample.config.json` into your project git repo in folder `wordpress` as `wordpress-to-github.config.json`, update settings to link to the correct pantheon (WordPress) instance and target branches.
 
 ## Set up FaaS services
 
