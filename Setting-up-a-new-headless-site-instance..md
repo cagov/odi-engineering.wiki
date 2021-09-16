@@ -23,7 +23,7 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
 4. Add Pantheon git repo as a remote. 
 5. Push code up to Pantheon. This will install our full WordPress publishing platform in the development environment.
 4. Do any additional work as needed.
-5. When ready, push code up to live instance and proceed with setting up the rest of the pipeline.
+5. When ready, push code up through `test` to `live` instance and proceed with setting up the rest of the pipeline.
 
 ### Upgrades and maintenance
 We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted. 
