@@ -14,8 +14,8 @@ Editor set up:
 * Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
 
 Pantheon has three environments, dev, test and live. We are using `dev` and `live`. (`test` is for integrations and site upgrades.)
-`dev-*.pantheonsite.io`: Development database (maps to `development.*.ca.gov`)
-`live-*.pantheonsite.io`: Production database (maps to `*.ca.gov` and `staging.*.ca.gov`)
+* `dev-*.pantheonsite.io`: Development database (maps to `development.*.ca.gov`)
+* `live-*.pantheonsite.io`: Production database (maps to `*.ca.gov` and `staging.*.ca.gov`)
 
 2. Switch development instance to Git mode. Get the Git repo name.
 3. Clone `cagov/____` repo. 
