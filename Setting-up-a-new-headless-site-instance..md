@@ -38,6 +38,15 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 ----
 
 ## Set up a new headless github repo
+* Clone `@cagov/____` and push the code to a new repo that matches the public domain.
+* `main` maps to the `*.ca.gov` instance
+* `staging` maps to the `staging.*.ca.gov` instance
+* `development` maps to the `development.*.ca.gov` instance
+* Long-term feature branches can have a descriptive working name and spin up additional buckets as needed.
+* Ideally development work uses an github issue number as the prefix (example: `415/menu-development`)
+* You can tag commits with `#xxx` to connect commits to issue tracking.
+* Sometimes we have speedy development that's not issued. Either prefix with your initials and/or the date.
+* It's okay to close Merged or Closed branches.
 
 ## Set up a new AWS bucket and publish the headless instance to AWS
 * Get AWS account
