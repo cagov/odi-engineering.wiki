@@ -42,8 +42,10 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 ## Set up a new AWS bucket and publish the headless instance to AWS
 * Get AWS account
 * Go to s3 management console
-* Create new bucket
+* Create new bucket (`US West (N. California) us-west-1`)
 * Copy settings from similar bucket (example: cannabis.ca.gov)
+* Permissions > Uncheck Block all public access 
+* Set the bucket policy
 
 ## Set up cloudfront
 
