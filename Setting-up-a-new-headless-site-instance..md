@@ -8,7 +8,7 @@ Editor set up:
 * We are using sandbox sites for development and prototypes and coordinate hosting options for any production instances. 
 * Add an admin account and use security protocols for establishing the admin password.
 * Share admin access with another engineering person as a back up and document this in project archive.
-* Set up SSH access so that you can push code.
+* Set up SSH access so that you can push code for updates. Updates in this workflow are manual.
 * Add the domain to Airtable (ODI Engineering) to keep track of it.
 * Add the domain to the project documentation. It's the login area for the whole team.
 * Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
