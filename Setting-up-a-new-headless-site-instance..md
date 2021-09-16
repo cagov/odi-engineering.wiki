@@ -49,7 +49,7 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * It's okay to close Merged or Closed branches.
 
 ## Set up a new AWS bucket and publish the headless instance to AWS
-* Get AWS account
+* Get AWS account (and set up account with security protocols)
 * Go to s3 management console
 * Create new bucket (`US West (N. California) us-west-1`)
 * Copy settings from similar bucket (example: cannabis.ca.gov)
