@@ -9,8 +9,8 @@ Editor set up:
 * Add an admin account and use security protocols for establishing the admin password.
 * Share admin access with another engineering person as a back up and document this in project archive.
 * Set up SSH access so that you can push code for updates. Updates in this workflow are manual.
-* Add the domain to Airtable (ODI Engineering) to keep track of it.
-* Add the domain to the project documentation. It's the login area for the whole team.
+* Add the domain to Airtable ([ODI Engineering](https://airtable.com/app4iTuAcKA6HZIJm/tbl4OuYcx6kQxMpsS/viweWJLwE7lvh4Kij?blocks=hide)) to help us keep an inventory of our services.
+* Add the domain to the project documentation. This site becomes the login area for the whole content team.
 * Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
 
 dev-*.pantheonsite.io: Development database (maps to `development.*.ca.gov`)
