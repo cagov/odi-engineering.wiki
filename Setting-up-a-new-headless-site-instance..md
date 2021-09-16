@@ -4,7 +4,7 @@ Editor set up:
 1. Create Pantheon site. 
 * Create [Pantheon](pantheon.io) account
 * Create new site in the [dashboard](dashboard.pantheonsite.io)
-* Use naming pattern domain-ca-gov (e.g. covid19-ca-gov, drought-ca-gov, cannabis-ca-gov)
+* Use naming pattern `domain-ca-gov` (e.g. covid19-ca-gov, drought-ca-gov, cannabis-ca-gov)
 * We are using sandbox sites for development and prototypes and coordinate hosting options for any production instances. 
 * Add an admin account and use security protocols for establishing the admin password.
 * Share admin access with another engineering person as a back up and document this in project archive.
