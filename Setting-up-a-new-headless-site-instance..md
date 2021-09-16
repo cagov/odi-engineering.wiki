@@ -1,5 +1,4 @@
-
-Setting up a WordPress to headless publishing system
+## Setting up a WordPress to headless publishing system
 
 Editor set up:
 1. Create Pantheon site. 
@@ -20,9 +19,29 @@ live-*.pantheonsite.io: Production database (maps to `*.ca.gov` and `staging.*.c
 2. Switch development instance to Git mode. Get the Git repo name.
 3. Clone `cagov/____` repo. 
 4. Add Pantheon git repo as a remote. 
-5. Push code up to Pantheon. This will install our full WordPress publishing platform. This will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted.
-4. 
+5. Push code up to Pantheon. This will install our full WordPress publishing platform in the development environment.
+4. Do any additional work as needed.
+5. When ready, push code up to live instance and proceed with setting up the rest of the pipeline.
+
+Upgrades and maintenance
+We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted.
 
 Other resources
 * Add new editors
 * Editor training materials
+
+
+----
+
+## Set up a new headless github repo
+
+## Set up a new AWS bucket and publish the headless instance to AWS
+
+## Set up cloudfront
+
+## Set up domain
+
+## Set up wordpress-to-github
+
+## Set up FaaS services
+
