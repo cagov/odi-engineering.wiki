@@ -41,6 +41,7 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Clone `@cagov/____` and push the code to a new repo that matches the public domain.
 * `main` maps to the `*.ca.gov` instance
 * `staging` maps to the `staging.*.ca.gov` instance
+* `preview` maps to the dynamic preview rendering service (currently hosted on Azure FaaS as a microservice.)
 * `development` maps to the `development.*.ca.gov` instance
 * Long-term feature branches can have a descriptive working name and spin up additional buckets as needed.
 * Ideally development work uses an github issue number as the prefix (example: `415/menu-development`)
