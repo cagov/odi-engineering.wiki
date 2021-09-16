@@ -12,6 +12,7 @@ Editor set up:
 * Add the domain to Airtable ([ODI Engineering](https://airtable.com/app4iTuAcKA6HZIJm/tbl4OuYcx6kQxMpsS/viweWJLwE7lvh4Kij?blocks=hide)) to help us keep an inventory of our services.
 * Add the domain to the project documentation. This site becomes the login area for the whole content team.
 * Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
+* Tell whole team, and sign up for update notifications for the `cagov/____` repo to get updates.
 
 Pantheon has three environments, dev, test and live. We are using `dev` and `live`. (`test` is for integrations and site upgrades.)
 * `dev-*.pantheonsite.io`: Development database (maps to `development.*.ca.gov`)
@@ -25,7 +26,9 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
 5. When ready, push code up to live instance and proceed with setting up the rest of the pipeline.
 
 ### Upgrades and maintenance
-We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted.
+We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted. 
+
+
 
 ### Other resources
 * Add new editors
