@@ -45,11 +45,12 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Create new bucket (`US West (N. California) us-west-1`)
 * Copy settings from similar bucket (example: cannabis.ca.gov)
 * Permissions > Uncheck Block all public access 
-* Set the bucket policy
+* Set the bucket policy (this requires an active domain to fully work) 
 
 ## Set up cloudfront
 
 ## Set up domain
+* Create a support request ticket
 
 ## Set up wordpress-to-github
 
