@@ -40,6 +40,10 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 ## Set up a new headless github repo
 
 ## Set up a new AWS bucket and publish the headless instance to AWS
+* Get AWS account
+* Go to s3 management console
+* Create new bucket
+* Copy settings from similar bucket (example: cannabis.ca.gov)
 
 ## Set up cloudfront
 
