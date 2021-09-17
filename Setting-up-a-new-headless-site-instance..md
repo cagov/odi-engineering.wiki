@@ -66,7 +66,15 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Clone `@cagov/wordpress-to-github` repo
 * Edit `WordPressSync/endpoints.json` and add references to the github repos (main, staging and development)
 * Submit PR
-* Copy `wordpress-to-github/schemas/wordpress-to-github-sample.config.json` into your project git repo in folder `wordpress` as `wordpress-to-github.config.json`, update settings to link to the correct pantheon (WordPress) instance and target branches.
+* Add settings to the `main`, `staging`, `development` and `preview` branches. To do this: 
+1. copy `wordpress-to-github/schemas/wordpress-to-github-sample.config.json` into your project git repo in folder `wordpress` as `wordpress-to-github.config.json`. 
+2. Update settings to link to the correct pantheon (WordPress) instance and target branches.
 
-## Set up FaaS services
+## Set up a new FaaS service
+* Get Azure access
+* Get authentication information from Carter
+* A sample authentication file is here: `_____`.
 
+The kinds of services we use for headless publishing are:
+* wordpress-to-github: A trigger and recurring service that takes content changes from WordPress and saves them in a particular folder in a branch of a github repository.
+* Preview service: A microservice endpoint that generates a rendered preview of draft WordPress content. Each endpoint uses a branch set as a `preview` branch, and uses a static generated site's 11ty build configuration to render the page with data from WordPress's autosave API. This service utilizes a share URL. On the WordPress side, a small custom plugin will be configured to point to this microservice, provided that the endpoint data is available through a setting.
