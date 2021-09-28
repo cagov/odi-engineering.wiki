@@ -55,12 +55,24 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Create new bucket (`US West (N. California) us-west-1`)
 * Copy settings from similar bucket (example: cannabis.ca.gov)
 * Permissions > Uncheck Block all public access 
-* Set the bucket policy
+* Set the bucket policy. You can copy this from an existing bucket and change the bucket name which appears once
+* Edit bucket settings to configure as web host and set index.html as the default document
 
 ## Set up cloudfront
+* Create new cloudfront distribution
+  * Choose your new S3 bucket as the origin and enter the browseable domain found in bucket website host settings as the origin domain. This will be in this format: headless.cannabis.ca.gov.s3-website-us-west-1.amazonaws.com
+  * Make sure index.html is set as default root object
 
 ## Set up domain
-* Create a support request ticket
+* First request a certificate in AWS certificate manager
+  * Choose to verify ownership via DNS
+  * If we are allowed to use this .gov domain according to AWS a CNAME record file will be provided
+  * If AWS doesn't have this domain on their .ca.gov allowed domain list the request will get blocked at this point and no CNAME verification record will be provided.
+    * If this happens we need to open a support ticket with AWS and get the new domain added to the list of domains we are allowed to issue certs for.
+  * When you have domain ownership verification CNAME details Create a support request ticket for CDT using Service now. Chad has access and details to perform this step.
+  * CDT will add the desired CNAME records and when they are present the new certificate requested from AWS will be available
+  * You can add the domain to the cloudfront buckets list of CNAMEs it should respond to and choose the newly available security certificate associated with that domain.
+* Then open a service now ticket for CDT to point traffic for that domain to the cloudfront instance. Provide the cloudfront domain details in the ticket.
 
 ## Set up wordpress-to-github
 * Clone `@cagov/wordpress-to-github` repo
