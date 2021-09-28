@@ -56,12 +56,15 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 * Copy settings from similar bucket (example: cannabis.ca.gov)
 * Permissions > Uncheck Block all public access 
 * Set the bucket policy. You can copy this from an existing bucket and change the bucket name which appears once
-* Edit bucket settings to configure as web host and set index.html as the default document
+* Edit bucket properties to enable static website hosting
+  * Enter index.html as the default document
+  * Once you enable static website hosting you will get a browseable domain for the bucket. You will use this when setting up cloudfront as the origin domain
 
 ## Set up cloudfront
 * Create new cloudfront distribution
   * Choose your new S3 bucket as the origin and enter the browseable domain found in bucket website host settings as the origin domain. This will be in this format: headless.cannabis.ca.gov.s3-website-us-west-1.amazonaws.com
   * Make sure index.html is set as default root object
+  * Other Cloudfront default settings are fine, domain and certificate assignment for cloudfront are in the next section
 
 ## Set up domain
 * First request a certificate in AWS certificate manager
