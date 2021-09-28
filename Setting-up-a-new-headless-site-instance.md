@@ -69,10 +69,10 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
   * If we are allowed to use this .gov domain according to AWS a CNAME record file will be provided
   * If AWS doesn't have this domain on their .ca.gov allowed domain list the request will get blocked at this point and no CNAME verification record will be provided.
     * If this happens we need to open a support ticket with AWS and get the new domain added to the list of domains we are allowed to issue certs for.
-  * When you have domain ownership verification CNAME details Create a support request ticket for CDT using Service now. Chad has access and details to perform this step.
+  * When you have domain ownership verification CNAME details create a support request ticket for CDT using Service now. Chad has access and details to perform this step.
   * CDT will add the desired CNAME records and when they are present the new certificate requested from AWS will be available
   * You can add the domain to the cloudfront buckets list of CNAMEs it should respond to and choose the newly available security certificate associated with that domain.
-* Then open a service now ticket for CDT to point traffic for that domain to the cloudfront instance. Provide the cloudfront domain details in the ticket.
+* Then open a service now ticket for CDT to point traffic for that domain to the cloudfront instance. Provide the cloudfront domain in the ticket.
 
 ## Set up wordpress-to-github
 * Clone `@cagov/wordpress-to-github` repo
