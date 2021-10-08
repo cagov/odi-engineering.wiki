@@ -1,4 +1,5 @@
 | Endpoint | Used by | 
+| --- | --- | 
 | /wp-json/v2/pages | `wordpress-to-github` |
 | /wp-json/v2/posts | `wordpress-to-github` |
 | /wp-json/v2/media | `wordpress-to-github` |
