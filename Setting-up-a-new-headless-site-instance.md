@@ -1,22 +1,26 @@
 ## Setting up a WordPress to headless publishing system
+Content updates in this workflow are manual.
 
-Editor set up:
-1. Create Pantheon site. 
-* Create [Pantheon](https://pantheon.io) account
-* Create new site in the [dashboard](https://dashboard.pantheon.io)
-* Use naming pattern `domain-ca-gov` (example: `covid19-ca-gov`, `drought-ca-gov`, `cannabis-ca-gov`)
-* We are using sandbox sites for development and prototypes and coordinate hosting options for any production instances. 
-* Add an admin account and use security protocols for establishing the admin password.
+### Create Pantheon site. 
+* Create [Pantheon](https://pantheon.io) account and [set up ssh access](https://pantheon.io/docs/ssh-keys) (first time only)
+* Create new WordPress site in the [dashboard](https://dashboard.pantheon.io)
+  * Use naming pattern `domain-ca-gov` (example: `covid19-ca-gov`, `drought-ca-gov`, `cannabis-ca-gov`)
+  * We are using sandbox sites for development and prototypes and coordinate hosting options for any production instances. 
+* Click the *Site Admin* button on the Pantheon Dashboard and follow instructions to initialize the the site.
+  * Use security protocols for establishing the admin password.
+
+### Document new site.
 * Share admin access with another engineering person as a back up and document this in project archive.
-* Set up SSH access so that you can push code for updates. Updates in this workflow are manual.
+  ❓ Can we create a group within LastPass to share admin passwords and/or instruct team on how to reset passwords using wp-cli and Pantheon db access?
 * Add the domain to Airtable ([ODI Engineering](https://airtable.com/app4iTuAcKA6HZIJm/tbl4OuYcx6kQxMpsS/viweWJLwE7lvh4Kij?blocks=hide)) to help us keep an inventory of our services.
 * Add the domain to the project documentation. This site becomes the login area for the whole content team.
-* Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
 * Tell whole team, and sign up for update notifications for the `cagov/____` repo to get updates.
 
+### Connect Pantheon code to Github repo.
 Pantheon has three environments, dev, test and live. We are using `dev` and `live`. (`test` is for integrations and site upgrades.)
 * `dev-*.pantheonsite.io`: Development database (maps to `development.*.ca.gov`)
 * `live-*.pantheonsite.io`: Production database (maps to `*.ca.gov` and `staging.*.ca.gov`)
+  🗒️ Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
 
 2. Switch development instance to Git mode. Get the Git repo name.
 3. Clone `cagov/____` repo. 
