@@ -1,36 +1,35 @@
 ## Setting up a WordPress to headless publishing system
-Content updates in this workflow are manual.
 
-### Create Pantheon site. 
+### 1. Create Pantheon site. 
 * Create [Pantheon](https://pantheon.io) account and [set up ssh access](https://pantheon.io/docs/ssh-keys) (first time only)
 * Create new WordPress site in the [dashboard](https://dashboard.pantheon.io)
   * Use naming pattern `domain-ca-gov` (example: `covid19-ca-gov`, `drought-ca-gov`, `cannabis-ca-gov`)
   * We are using sandbox sites for development and prototypes and coordinate hosting options for any production instances. 
 * Click the *Site Admin* button on the Pantheon Dashboard and follow instructions to initialize the the site.
   * Use security protocols for establishing the admin password.
+* Switch development instance to Git mode. 
 
-### Document new site.
-* Share admin access with another engineering person as a back up and document this in project archive.
-  ❓ Can we create a group within LastPass to share admin passwords and/or instruct team on how to reset passwords using wp-cli and Pantheon db access?
-* Add the domain to Airtable ([ODI Engineering](https://airtable.com/app4iTuAcKA6HZIJm/tbl4OuYcx6kQxMpsS/viweWJLwE7lvh4Kij?blocks=hide)) to help us keep an inventory of our services.
-* Add the domain to the project documentation. This site becomes the login area for the whole content team.
-* Tell whole team, and sign up for update notifications for the `cagov/____` repo to get updates.
-
-### Connect Pantheon code to Github repo.
 Pantheon has three environments, dev, test and live. We are using `dev` and `live`. (`test` is for integrations and site upgrades.)
 * `dev-*.pantheonsite.io`: Development database (maps to `development.*.ca.gov`)
 * `live-*.pantheonsite.io`: Production database (maps to `*.ca.gov` and `staging.*.ca.gov`)
   🗒️ Ask Chach or Zakiya for more information or a walkthrough of Pantheon as a tool.
 
-2. Switch development instance to Git mode. Get the Git repo name.
+
+### 2. Install CAGOV WordPress installer. (This section needs work)
 3. Clone `cagov/____` repo. 
 4. Add Pantheon git repo as a remote. 
 5. Push code up to Pantheon. This will install our full WordPress publishing platform in the development environment.
 4. Do any additional work as needed.
 5. When ready, push code up through `test` to `live` instance and proceed with setting up the rest of the pipeline.
 
-### Upgrades and maintenance
-We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted. 
+### 2. Document new site.
+* Share admin access with another engineering person as a back up and document this in project archive.
+
+  ❓ Can we create a group within LastPass to share admin passwords and/or instruct team on how to reset passwords using wp-cli and Pantheon db access?
+
+* Add the domain to Airtable ([ODI Engineering](https://airtable.com/app4iTuAcKA6HZIJm/tbl4OuYcx6kQxMpsS/viweWJLwE7lvh4Kij?blocks=hide)) to help us keep an inventory of our services.
+* Add the domain to the project documentation. This site becomes the login area for the whole content team.
+* Tell whole team, and sign up for update notifications for the `cagov/____` repo to get updates.
 
 
 
@@ -97,6 +96,10 @@ We will have periodic upgrades and a maintenance pattern that we will follow for
 The kinds of services we use for headless publishing are:
 * wordpress-to-github: A trigger and recurring service that takes content changes from WordPress and saves them in a particular folder in a branch of a github repository.
 * Preview service: A microservice endpoint that generates a rendered preview of draft WordPress content. Each endpoint uses a branch set as a `preview` branch, and uses a static generated site's 11ty build configuration to render the page with data from WordPress's autosave API. This service utilizes a share URL. On the WordPress side, a small custom plugin will be configured to point to this microservice, provided that the endpoint url is available through a setting.
+
+### Upgrades and maintenance
+We will have periodic upgrades and a maintenance pattern that we will follow for security updates, platform updates, and getting new features and bug fixes. The updates will be coordinated with PMs so that the editor workflows are not impacted. 
+
 
 ### Setting up WordPress to Github microservice
 
