@@ -63,11 +63,12 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
   * Enter index.html as the default document
   * Once you enable static website hosting you will get a browseable domain for the bucket. You will use this when setting up cloudfront as the origin domain
 
-## Set up cloudfront
-* Create new cloudfront distribution
+## Set up AWS CloudFront
+* Log in to AWS and navigate to Services > CloudFront
+* Create new CloudFront distribution
   * Choose your new S3 bucket as the origin and enter the browseable domain found in bucket website host settings as the origin domain. This will be in this format: headless.cannabis.ca.gov.s3-website-us-west-1.amazonaws.com
   * Make sure index.html is set as default root object
-  * Other Cloudfront default settings are fine, domain and certificate assignment for cloudfront are in the next section
+  * Other CloudFront default settings are fine, domain and certificate assignment for CloudFront are in the next section
 
 ## Set up domain
 * First request a certificate in AWS certificate manager
