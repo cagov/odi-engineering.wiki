@@ -82,6 +82,10 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
   * You can add the domain to the cloudfront buckets list of CNAMEs it should respond to and choose the newly available security certificate associated with that domain.
 * Then open a service now ticket for CDT to point traffic for that domain to the cloudfront instance. Provide the cloudfront domain in the ticket.
 
+## Deploying to S3/CloudFront
+- Create a git action by creating a yml file like https://github.com/cagov/cannabis.ca.gov/blob/main/.github/workflows/eleventy_build.yml#L38 that contains the steps: "Deploy to S3" and "invalidate"
+- You need to add the AWS credentials to the github repo like in cannabis or drought. 
+
 ## Set up wordpress-to-github
 * Clone `@cagov/wordpress-to-github` repo
 * Edit `WordPressSync/endpoints.json` and add references to the github repos (main, staging and development)
