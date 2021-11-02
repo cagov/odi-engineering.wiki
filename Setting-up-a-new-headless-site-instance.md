@@ -86,6 +86,10 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
 - Create a git action by creating a yml file like https://github.com/cagov/cannabis.ca.gov/blob/main/.github/workflows/eleventy_build.yml#L38 that contains the steps: "Deploy to S3" and "invalidate"
 - You need to add the AWS credentials to the github repo like in cannabis or drought. 
 
+## CORS on S3/CloudFront
+* Add a CORS policy to the S3 bucket in the Permissions section. Allow CORS access by desired domains via GET. Sample CORS policies <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html">here</a>
+* When retrieving from CloudFront follow <a href="https://aws.amazon.com/premiumsupport/knowledge-center/no-access-control-allow-origin-error/">these instructions</a> to make sure the headers are being forwarded as required to the origin. We have a CloudFront top level CORs policy that can be reused on distributions where CORS is required.
+
 ## Set up wordpress-to-github
 * Clone `@cagov/wordpress-to-github` repo
 * Edit `WordPressSync/endpoints.json` and add references to the github repos (main, staging and development)
