@@ -89,6 +89,7 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
 ## CORS on S3/CloudFront
 * Add a CORS policy to the S3 bucket in the Permissions section. Allow CORS access by desired domains via <b>GET</b>. Sample CORS policies <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html">here</a>
 * Clear the CloudFront cache after every change 
+* Adding the ability for CloudFront to return OPTIONS by editing the default behavior was also required. This is described at the end of the page linked below
 
 The following steps were not necessary when allowing CORS on data.covid19.ca.gov but provide detailed troubleshooting of CloudFront CORS issues:
 
