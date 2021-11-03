@@ -87,7 +87,11 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
 - You need to add the AWS credentials to the github repo like in cannabis or drought. 
 
 ## CORS on S3/CloudFront
-* Add a CORS policy to the S3 bucket in the Permissions section. Allow CORS access by desired domains via GET. Sample CORS policies <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html">here</a>
+* Add a CORS policy to the S3 bucket in the Permissions section. Allow CORS access by desired domains via <b>GET</b>. Sample CORS policies <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html">here</a>
+* Clear the CloudFront cache after every change 
+
+The following steps were not necessary when allowing CORS on data.covid19.ca.gov but provide detailed troubleshooting of CloudFront CORS issues:
+
 * When retrieving from CloudFront follow <a href="https://aws.amazon.com/premiumsupport/knowledge-center/no-access-control-allow-origin-error/">these instructions</a> to make sure the headers are being forwarded as required to the origin. We have a CloudFront top level CORs policy that can be reused on distributions where CORS is required.
 
 ## Set up wordpress-to-github
