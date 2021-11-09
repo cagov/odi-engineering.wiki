@@ -104,47 +104,50 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 2. Update settings to link to the correct pantheon (WordPress) instance and target branches.
 
 ## Set up a new FaaS service
-* Get Azure access 
-
+1. Get Azure access 
 
 1. Create Function App
-  - Function App > Create
+    - Function App > Create
   
-  - on Basics tab, enter the following:
+    - on Basics tab, enter the following:
 
-    |field|service|
-    |-------|-------|
-    |Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
-    |Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
-    |Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
-    |Publish |  Code| 
-    |Runtime stack | Node.js| 
-    |Version|  14 LTS| 
-    |Region | West US| 
+        |field|service|
+        |-------|-------|
+        |Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
+        |Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
+        |Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
+        |Publish |  Code| 
+        |Runtime stack | Node.js| 
+        |Version|  14 LTS| 
+        |Region | West US| 
 
-  - Ignore the other tabs. 
+    - Ignore the other tabs. 
 
-  - Click Review & Create 
+    - Click Review & Create 
 
-  - Click Create
+    - Click Create
 
 2. Add code to Azure 
 
-  - Go to FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV > Deployment Center
+    - Go to FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV > Deployment Center
 
-  - Choose Source: GitHub
+    - Choose Source: GitHub
 
-  - Authorize Github and add the services-github-to-wordpress-{SITE-SLUG} repo and branch
+    - Authorize Github and add the services-github-to-wordpress-{SITE-SLUG} repo and branch
 
-  - Copy generated GitHub actions .yml file (@todo - Document how to get this file after hitting save.)
+    - Copy generated GitHub actions .yml file (@todo - Document how to get this file after hitting save.)
 
-  - Copy the generated file to the .github/workflows folder in the services-github-to-wordpress-{SITE-SLUG} repo 
+    - Copy the generated file to the .github/workflows folder in the services-github-to-wordpress-{SITE-SLUG} repo 
 
-  - Click save. 
+    - Click save. 
 
-  - Go to Azure MY APP > Functions > Click "Refresh" to see your functions.
+    - Go to Azure MY APP > Functions > Click "Refresh" to see your functions.
 
-3. Create auth keys on the *Configuration* page.
+3. Create application strings
+
+    - Go to FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV > Configuration.
+
+    - Add GITHUB_EMAIL GITHUB_NAME GITHUB_TOKEN and SLACKBOT_TOKEN
 
 4. @todo
 
