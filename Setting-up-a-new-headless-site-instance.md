@@ -147,7 +147,11 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 
     - Go to FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV > Configuration.
 
+    - Get the github email and token that you want to use; Make sure that user has write access to the target repo (@cagov/drought.ca.gov for example)
+
     - Add GITHUB_EMAIL GITHUB_NAME GITHUB_TOKEN and SLACKBOT_TOKEN
+
+   
 
 4. @todo
 
