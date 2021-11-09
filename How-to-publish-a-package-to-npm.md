@@ -1,3 +1,5 @@
+`npm` is "the world's largest software package repository. We use it to publish our modular code for re-use in projects with the node package manager, usually through a `package.json` file.
+
 - The docs for the publish command: <a href="https://docs.npmjs.com/cli/v7/commands/npm-publish">https://docs.npmjs.com/cli/v7/commands/npm-publish</a>, the command we run is:
 
 ```
