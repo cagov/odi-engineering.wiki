@@ -63,7 +63,7 @@ Pantheon has three environments, dev, test and live. We are using `dev` and `liv
   * Enter index.html as the default document
   * Once you enable static website hosting you will get a browseable domain for the bucket. You will use this when setting up cloudfront as the origin domain
 
-## Set up Vanity Url (xxx.ca.gov)
+## Set up *.ca.gov domain. 
 ### 1. Set up AWS CloudFront 
 * Log in to AWS and navigate to Services > CloudFront
 * Create new CloudFront distribution
