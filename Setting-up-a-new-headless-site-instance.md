@@ -112,15 +112,15 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
   
   - on Basics tab, enter the following:
 
-|field|service|
-|-------|-------|
-|Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
-|Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
-|Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
-|Publish |  Code| 
-|Runtime stack | Node.js| 
-|Version|  14 LTS| 
-|Region | West US| 
+    |field|service|
+    |-------|-------|
+    |Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
+    |Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
+    |Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
+    |Publish |  Code| 
+    |Runtime stack | Node.js| 
+    |Version|  14 LTS| 
+    |Region | West US| 
 
   - Ignore the other tabs. 
 
@@ -144,7 +144,9 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 
   - Go to Azure MY APP > Functions > Click "Refresh" to see your functions.
 
+3. Create auth keys on the *Configuration* page.
 
+4. @todo
 
 ------
 The kinds of services we use for headless publishing are:
