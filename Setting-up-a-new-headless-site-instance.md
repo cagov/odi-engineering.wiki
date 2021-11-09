@@ -135,9 +135,7 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 
     - Authorize Github and add the services-github-to-wordpress-{SITE-SLUG} repo and branch
 
-    - Copy generated GitHub actions .yml file (@todo - Document how to get this file after hitting save.)
-
-    - Copy the generated file to the .github/workflows folder in the services-github-to-wordpress-{SITE-SLUG} repo 
+    - Generated GitHub actions .yml file will be committed to your services-github-to-wordpress-{SITE-SLUG}  repo.
 
     - Click save. 
 
