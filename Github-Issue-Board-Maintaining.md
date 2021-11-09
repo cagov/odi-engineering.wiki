@@ -1,0 +1,3 @@
+- Add board maintainer on cagov main board
+- Do issue grooming training
+- Daily board updates
