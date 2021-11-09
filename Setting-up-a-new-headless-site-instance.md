@@ -96,7 +96,7 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 * When retrieving from CloudFront follow <a href="https://aws.amazon.com/premiumsupport/knowledge-center/no-access-control-allow-origin-error/">these instructions</a> to make sure the headers are being forwarded as required to the origin. We have a CloudFront top level CORs policy that can be reused on distributions where CORS is required.
 
 ## Set up wordpress-to-github
-* Clone `@cagov/wordpress-to-github` repo
+* Clone `@cagov/wordpress-to-github` repo to `services-wordpress-to-github-{SITE-SLUG}`
 * Edit `WordPressSync/endpoints.json` and add references to the github repos (main, staging and development)
 * Submit PR
 * Add settings to the `main`, `staging`, `development` and `preview` branches. To do this: 
@@ -104,10 +104,49 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 2. Update settings to link to the correct pantheon (WordPress) instance and target branches.
 
 ## Set up a new FaaS service
-* Get Azure access
-* Get authentication information from Carter
-* A sample authentication file is here: `_____`.
+* Get Azure access 
 
+
+1. Create Function App
+  - Function App > Create
+  
+  - on Basics tab, enter the following:
+
+|field|service|
+|-------|-------|
+|Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
+|Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
+|Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
+|Publish |  Code| 
+|Runtime stack | Node.js| 
+|Version|  14 LTS| 
+|Region | West US| 
+
+  - Ignore the other tabs. 
+
+  - Click Review & Create 
+
+  - Click Create
+
+2. Add code to Azure 
+
+  - Go to FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV > Deployment Center
+
+  - Choose Source: GitHub
+
+  - Authorize Github and add the services-github-to-wordpress-{SITE-SLUG} repo and branch
+
+  - Copy generated GitHub actions .yml file (@todo - Document how to get this file after hitting save.)
+
+  - Copy the generated file to the .github/workflows folder in the services-github-to-wordpress-{SITE-SLUG} repo 
+
+  - Click save. 
+
+  - Go to Azure MY APP > Functions > Click "Refresh" to see your functions.
+
+
+
+------
 The kinds of services we use for headless publishing are:
 * wordpress-to-github: A trigger and recurring service that takes content changes from WordPress and saves them in a particular folder in a branch of a github repository.
 * Preview service: A microservice endpoint that generates a rendered preview of draft WordPress content. Each endpoint uses a branch set as a `preview` branch, and uses a static generated site's 11ty build configuration to render the page with data from WordPress's autosave API. This service utilizes a share URL. On the WordPress side, a small custom plugin will be configured to point to this microservice, provided that the endpoint url is available through a setting.
