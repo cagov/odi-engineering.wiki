@@ -33,13 +33,22 @@ This allows them to be installed only if the dist tag is specified on the instal
 
 Workflow:
 - Publish a new version of a package and specify the tag beta
+
+```sh
+npm publish --tag beta
+```
+
 - Install everywhere you want to test specifiying the pagage@beta when installing
 - When tests are complete the beta tag has to be removed from the latest npm package
+
+```sh
+npm dist-tag rm @cagov/your-package beta
+```
+
 - The package does not have to be version bumped again if no code changes are required
 - But the latest tag will have to be manually reapplied after the beta dist tag has been removed from the latest version on npm
 
 ```sh
-npm dist-tag rm @cagov/your-package beta
 npm dist-tag add @cagov/your-package@1.0.4 latest
 ```
 
