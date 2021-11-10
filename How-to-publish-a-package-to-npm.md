@@ -41,4 +41,6 @@ Workflow:
 
 ## Installing a package on a project
 * To use your new package in a project folder, you will need to install it in `package.json`.
-* We mostly use [dependabot](https://github.com/dependabot)
+
+## Check for package updates on a project
+* We mostly use [dependabot](https://github.com/dependabot).
