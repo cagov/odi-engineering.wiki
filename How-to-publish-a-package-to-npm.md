@@ -13,3 +13,16 @@ npm publish --access public
 npm login
 ```
 on your command line to establish a session
+
+## Publishing beta versions
+
+New versions can be tagged using <a href="https://docs.npmjs.com/cli/v7/commands/npm-dist-tag">https://docs.npmjs.com/cli/v7/commands/npm-dist-tag</a>s 
+
+This allows them to be installed only if the dist tag is specified on the install command so they can be tested from npm but people installing the package without specifying the tag won't get the beta tagged version.
+
+Workflow:
+- Publish a new version of a package and specify the tag beta
+- Install everywhere you want to test specifiying the pagage@beta when installing
+- When tests are complete the beta tag has to be removed from the latest npm package
+- The package does not have to be version bumped again if no code changes are required
+- But the latest tag will have to be manually reapplied after the beta dist tag has been removed from the latest version on npm
