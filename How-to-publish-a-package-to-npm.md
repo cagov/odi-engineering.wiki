@@ -1,5 +1,10 @@
 `npm` is "the world's largest software package repository. We use it to publish our modular code for re-use in projects with the node package manager, usually through a `package.json` file.
 
+## Creating an npm account
+1. Create an [account](https://docs.npmjs.com/creating-a-new-npm-user-account) on to npmjs.com
+2. Set up two-factor authentication
+3. Tell an ODI Admin (Aaron, Chach?) and we will add you to the organization.
+
 - The docs for the publish command: <a href="https://docs.npmjs.com/cli/v7/commands/npm-publish">https://docs.npmjs.com/cli/v7/commands/npm-publish</a>, the command we run is:
 
 ```
