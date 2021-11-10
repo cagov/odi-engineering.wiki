@@ -151,7 +151,10 @@ The following steps were not necessary when allowing CORS on data.covid19.ca.gov
 
    
 
-4. @todo
+4. Troubleshooting 
+
+   - Makes sure the .yml is partially in caps. Git won't see the difference necessarily. 
+   - Make sure endpoint is enabled in endpoints.json. 
 
 ------
 The kinds of services we use for headless publishing are:
