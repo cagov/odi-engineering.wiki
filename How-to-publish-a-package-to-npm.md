@@ -22,6 +22,14 @@ npm publish --access public
 - The publish command needs to be run from the root of the component's directory where its package.json is
 - npm doesn't allow anyone to unpublish things without contacting npm support anymore(<a href="https://qz.com/646467/how-one-programmer-broke-the-internet-by-deleting-a-tiny-piece-of-code/">since the left pad incident</a>) so double check the name value in the package.json before publishing a new package
 
+
+## Installing a package on a project
+* To use your new package in a project folder, you will need to install it in `package.json`.
+* Find out when packages are updated: [check-dependencies](https://www.npmjs.com/package/check-dependencies).
+
+## Versioning
+* Start brand new components using Semantic Versioning (semver) Example: `0.0.1`. 
+
 ## Publishing beta versions
 
 New versions can be tagged using <a href="https://docs.npmjs.com/cli/v7/commands/npm-dist-tag">https://docs.npmjs.com/cli/v7/commands/npm-dist-tag</a>s 
