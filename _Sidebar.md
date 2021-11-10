@@ -1,1 +1,1 @@
-This is the sidebar
+[Setting up a new headless site instance](https://github.com/cagov/odi-engineering/wiki/Setting-up-a-new-headless-site-instance)
