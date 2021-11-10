@@ -41,4 +41,4 @@ Workflow:
 
 ## Installing a package on a project
 * To use your new package in a project folder, you will need to install it in `package.json`.
-* Find out when packages are updated: [check-dependencies](https://www.npmjs.com/package/check-dependencies).
+* We mostly use [dependabot](https://github.com/dependabot)
