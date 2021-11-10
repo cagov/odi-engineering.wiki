@@ -38,6 +38,11 @@ Workflow:
 - The package does not have to be version bumped again if no code changes are required
 - But the latest tag will have to be manually reapplied after the beta dist tag has been removed from the latest version on npm
 
+```sh
+npm dist-tag rm @cagov/your-package beta
+npm dist-tag add @cagov/your-package@1.0.4 latest
+```
+
 
 ## Installing a package on a project
 * To use your new package in a project folder, you will need to install it in `package.json`.
