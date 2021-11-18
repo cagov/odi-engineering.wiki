@@ -125,6 +125,34 @@ Azure configurations:
 
 Code:
 
+### WordPress to Github microservice usage
+
+Every site that receives content updates in github from an external CMS has its own publishing middleware repository.
+
+| Repo | middleware |
+| ----------- | ----------- |
+| <a href="https://github.com/cagov/cannabis.ca.gov">https://github.com/cagov/cannabis.ca.gov</a> | <a href="https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov">https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov</a> |
+| <a href="https://github.com/cagov/digital.ca.gov">https://github.com/cagov/digital.ca.gov</a> | <a href="https://github.com/cagov/services-wordpress-to-github-digital-ca-gov">https://github.com/cagov/services-wordpress-to-github-digital-ca-gov</a> |
+
+Each middleware repository has multiple branches which correspond to different Azure FaaS instances.
+
+| middleware | branch | Azure Function |
+| ----------- | ----------- | ----------- |
+| <a href="https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov">https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov</a> | main | FA-GO-WORDPRESS-TO-GITHUB-CANNABIS-CA-GOV |
+| <a href="https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov">https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov</a> | development | FA-GO-WORDPRESS-TO-GITHUB-CANNABIS-CA-GOV-DEV |
+| <a href="https://github.com/cagov/services-wordpress-to-github-digital-ca-gov">https://github.com/cagov/services-wordpress-to-github-digital-ca-gov</a> | main | FA-GO-WORDPRESS-TO-GITHUB-DIGITAL-CA-GOV |
+| <a href="https://github.com/cagov/services-wordpress-to-github-digital-ca-gov">https://github.com/cagov/services-wordpress-to-github-digital-ca-gov</a> | development | FA-GO-WORDPRESS-TO-GITHUB-DIGITAL-CA-GOV-DEV |
+
+The repo and branch that the Azure Function uses for its deployment source are configured in the Azure Functions Deployment Center section.
+
+Since the development branch of the cannabis publishing middleware repository does not touch the production branch of the frontend repository we can test changes there like installing new beta versions of underlying packages. We publish the main functionality of the middleware as https://www.npmjs.com/package/@cagov/wordpress-to-github. The highest numbered version as of 11/18/2021 has a beta tag. This will not be installed unless you specify ```npm install @cagov/wordpress-to-github@beta```.
+
+The repository each middleware writes to and the CMS it pulls data from are configured in the WordPressSync/endpoints.json file in each middleware repo branch. This provides some helpful security so that source our destination write locations that could affect live sites cannot be modified without changing a middleware instance.
+
+There is great documentation on the endpoints.json file structure in the <a href="https://github.com/cagov/wordpress-to-github/">https://github.com/cagov/wordpress-to-github/</a> readme.
+
+The endpoints.json points to a repo, branch and wordpress config file. An example is: <a href="https://github.com/cagov/digital.ca.gov/blob/main/wordpress/wordpress-to-github.config.json">https://github.com/cagov/digital.ca.gov/blob/main/wordpress/wordpress-to-github.config.json</a> this file specifies the directories WordPress will write pages, posts and media to. This file may also include optional endpoints like redirects (https://github.com/cagov/cannabis.ca.gov/blob/staging/wordpress/config/wordpress-to-github.config.json#L13) which are retrieved and written to the github repo as well.
+
 ### Setting up a Preview rendering endpoint
 
 Requirements:
