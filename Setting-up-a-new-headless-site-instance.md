@@ -104,6 +104,7 @@ Here is an example of applying our custom CORS behavior to an existing CloudFron
 * Add settings to the `main`, `staging`, `development` and `preview` branches. To do this: 
 1. copy `wordpress-to-github/schemas/wordpress-to-github-sample.config.json` into your project git repo in folder `wordpress` as `wordpress-to-github.config.json`. 
 2. Update settings to link to the correct pantheon (WordPress) instance and target branches.
+3. Install the latest version of the <a href="https://www.npmjs.com/package/@cagov/wordpress-to-github">wordpress-to-github package from npm</a> 
 
 ## Set up a new FaaS service
 See [Set up a new FaaS service](https://github.com/cagov/odi-engineering/wiki/Set-up-a-new-FaaS-service)
