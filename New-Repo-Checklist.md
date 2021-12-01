@@ -16,6 +16,8 @@
 - [ ] Write a README
 
 @todo 
+
 Notes about naming conventions. 
+
 More info on writing readmes.
 
