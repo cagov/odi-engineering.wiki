@@ -2,7 +2,7 @@
      - cagov/[repository] > Settings > Manage access > Add teams. 
      - Choose **cagov/engineering** as a team member.
 
-- [ ] Auto-delete branches when pull request is closed (closed).
+- [ ] Auto-delete branches when pull request is closed (optional).
      - cagov/[repository] > Settings > Options. 
      - Check **Automatically delete head branches** 
 
@@ -10,8 +10,8 @@
      - cagov/projects/[Name of Proect] > Menu > ... > Settings > Linked Repositories > **Link a repository**
      - Choose the repo. Click **Link**
 
-- [ ] Add slack notifications (optional)
-     - See (documentation)[https://github.com/cagov/odi-engineering/wiki/Updating-Slack-Github-subscriptions]
+- [ ] Add Slack notifications 
+     - See [documentation](https://github.com/cagov/odi-engineering/wiki/Updating-Slack-Github-subscriptions)
 
 - [ ] Write a README
 
