@@ -9,3 +9,8 @@
      - Choose the repo. Click **Link**
 - [ ] Add slack notifications (optional)
      - /github subscribe cagov/[repository] 
+- [ ] Write a README
+
+@todo 
+Notes about naming conventions. 
+
