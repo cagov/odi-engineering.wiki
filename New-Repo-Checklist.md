@@ -13,11 +13,6 @@
 - [ ] Add Slack notifications 
      - See [documentation](https://github.com/cagov/odi-engineering/wiki/Updating-Slack-Github-subscriptions)
 
-- [ ] Write a README
+- [ ] Write a README (see [guide](https://github.com/cagov/design-system/wiki/Component-README-template-(DRAFT)) for recommendations)
 
-@todo 
-
-Notes about naming conventions. 
-
-More info on writing readmes.
 
