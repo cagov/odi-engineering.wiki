@@ -9,8 +9,8 @@
 
         |field|service|
         |-------|-------|
-        |Subscription| CDT/ODI Production (Question what's the difference between CDT/ODI Development and CDT/ODI Development?|
-        |Resource Group|  RG_CDT_PUB_ACOVID_W_P| 
+        |Subscription| CDT/ODI Development<sup>1</sup>  |
+        |Resource Group|  ask Chad or another team member | 
         |Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
         |Publish |  Code| 
         |Runtime stack | Node.js| 
@@ -52,3 +52,5 @@
    - Makes sure the .yml is partially in caps. Git won't see the difference necessarily. 
    - Make sure endpoint is enabled in endpoints.json. 
    - Try restart the service or redeploy if the service doesn't show any activity.
+
+<sup>1</sup> Use _CDT/ODI Production_ for production sites.
