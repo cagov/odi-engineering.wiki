@@ -10,7 +10,7 @@
         |field|service|
         |-------|-------|
         |Subscription| CDT/ODI Development<sup>1</sup>  |
-        |Resource Group|  ask Chad or another team member | 
+        |Resource Group|  RG-ODI-Sandbox<sup>2</sup> | 
         |Function App name | FA-GO-WORDPRESS-TO-GITHUB-{SITE-SLUG}-CA-GOV| 
         |Publish |  Code| 
         |Runtime stack | Node.js| 
@@ -54,3 +54,4 @@
    - Try restart the service or redeploy if the service doesn't show any activity.
 
 <sup>1</sup> Use _CDT/ODI Production_ for production sites.
+<sup>2</sup> Use the Resource Group that is appropriate for your use case. 
