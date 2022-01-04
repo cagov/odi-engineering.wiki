@@ -7,9 +7,6 @@ This guide helps automate creation of static sites, for testing purposes, within
 * AWS Certificate Manager
 * AWS S3
 * AWS Lambda
-* AWS CloudFormation
-
-The attached CloudFormation templates may be used to help automate creation of these resources. This guide will cover the manual process.
 
 ## Step 0: Know your subdomain
 
