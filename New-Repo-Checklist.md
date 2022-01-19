@@ -5,7 +5,7 @@
      - Imagine the project a year from now
      - Get feedback from team
 - [ ] Add engineering team to repo.
-     - cagov/[repository] > Settings > Manage access > Add teams. 
+     - cagov/[repository] > Settings > Collaborators & teams > Add teams. 
      - Choose **cagov/engineering** as a team member.
 
 - [ ] Auto-delete branches when pull request is closed (optional).
