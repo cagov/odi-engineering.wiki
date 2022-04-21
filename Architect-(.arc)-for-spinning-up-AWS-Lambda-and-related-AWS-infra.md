@@ -22,6 +22,3 @@ FYI:
 The architect scripts have to be run with very elevated permissions because they are creating new infra.
 
 If something goes wrong during the process of automatically provisioning stuff with architect it will rollback everything it has created. You can see what it has done in the cloudformation section of the AWS admin console.
-
-Example:
-If you were creating a backend for a low traffic form that was writing to airtable and sending an email you would have the following arc file:
