@@ -95,7 +95,7 @@ Let's set up the Lambda@Edge function. We'll eventually integrate this into Clou
 
 Go to the [AWS Lambda console](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions). 
 
-> Ensure you're in the `us-east-1` region. All Lambda@Edge functions for use in CloudFront must be added to the `us-east-1` region.
+> Ensure you're in the `us-east-1` region. All Lambda@Edge functions for use in CloudFront must be added to the `us-east-1` region. Check top menu bar for a geography such as "N. Virginia"
 
 ### Creating the function
 
