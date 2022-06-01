@@ -76,7 +76,7 @@ Ensure you replace `YOUR-PR-SUBDOMAIN` with your ***PR Subdomain***.
 
 Click *Save changes*.
 
-#### Lifestyle rules
+#### Lifecycle rules
 
 Go to the *Management* tab.
 
