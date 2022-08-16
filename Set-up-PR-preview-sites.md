@@ -156,6 +156,13 @@ Let's configure our SSL certificate for our PR preview sites. Head over to [AWS 
 
 > Ensure you're in the `us-east-1` region. All SSL certificates for use in CloudFormation must be added to the `us-east-1` region.
 
+> Find the menu: Look for "Request Certificates" or "List Certificates". It may be hidden behind a hamburger menu
+![184675669-c3c9d611-cc7b-46fa-af0d-8a9b8f33c4dc](https://user-images.githubusercontent.com/149436/184927584-c3988d71-0382-4ae9-9f5c-61c8c7b28db0.png)
+![184675666-741672d0-280a-4ff1-8e95-cfdc2682ce1f](https://user-images.githubusercontent.com/149436/184927603-4226ccbd-f6ab-4769-8f5e-f0c67a58a6a5.png)
+
+* Use List Certificates to check if your certificate was already created. If not, request a Certificate.
+
+
 ### Request a certificate
 
 * Click the orange *Request* button to create a new certificate.
