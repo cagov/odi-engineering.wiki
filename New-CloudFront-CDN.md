@@ -38,5 +38,3 @@ busting JavaScript) are deployed or if the page does not perform any security-se
 You can review the status of these headers with curl:
 
 <img width="721" alt="Screen Shot 2022-09-16 at 2 42 18 PM" src="https://user-images.githubusercontent.com/353360/190809620-310363b5-6aa5-450b-b374-50f2247a4e56.png">
-
-<img width="385" alt="Screen Shot 2022-09-16 at 2 50 22 PM" src="https://user-images.githubusercontent.com/353360/190809692-00db47a3-3260-4555-be8b-ef8cb7766923.png">
