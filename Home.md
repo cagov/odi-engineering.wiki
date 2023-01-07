@@ -1,2 +1,1 @@
-Welcome to the odi-engineering wiki!
-
+🚨 The ODI Engineering Wiki was moved to Coda on or around July 22, 2022.
