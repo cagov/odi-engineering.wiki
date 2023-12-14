@@ -91,7 +91,7 @@ Click *Save*.
 
 ## Step 2: AWS Lambda
 
-Let's set up the Lambda@Edge function. We'll eventually integrate this into CloudFormation.
+Let's set up the Lambda@Edge function. We'll eventually integrate this into CloudFront.
 
 Go to the [AWS Lambda console](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions). 
 
